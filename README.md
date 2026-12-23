@@ -8,7 +8,7 @@
 
 Lyra is a desktop app for building, testing and running systematic trading strategies. You build strategies from blocks or write them in Python, test them walk-forward on data they have never seen, combine them into portfolios and run them on a paper account or on MetaTrader 5. Studio, backtests, charts, data and live trading all run on your own machine, with or without an account.
 
-**[Download Lyra](../../releases)** for Windows, macOS or Linux.
+**[Download Lyra](../../releases)** for Windows or Linux.
 
 ## What's inside
 
@@ -27,7 +27,6 @@ Open the **[releases page](../../releases)**. The newest version is at the top: 
 | System | File |
 |---|---|
 | Windows 10 or 11, 64-bit | the `.exe` file, `Lyra-Setup-<version>.exe` |
-| macOS | the `.dmg` file |
 | Linux, 64-bit | the `.AppImage` file |
 
 You need that file only once: from then on Lyra updates itself. The other files of a release (`.yml`, `.blockmap`, `.zip`) are what installed copies read to update. If a release has no file for your system, that version is not available for it.
@@ -37,7 +36,7 @@ The program takes about 400 MB. Market data and backtests take more as you add t
 > [!NOTE]
 > Lyra is in beta, and every beta version is published as a **Pre-release**. Install the newest one: it will then receive the next betas and the final release by itself.
 
-To check a download, compare its SHA-256 with the one GitHub shows next to the file: `certutil -hashfile <file> SHA256` on Windows, `shasum -a 256 <file>` on macOS, `sha256sum <file>` on Linux.
+To check a download, compare its SHA-256 with the one GitHub shows next to the file: `certutil -hashfile <file> SHA256` on Windows, `sha256sum <file>` on Linux.
 
 ## Install
 
@@ -49,12 +48,6 @@ To check a download, compare its SHA-256 with the one GitHub shows next to the f
 4. Leave **Run Lyra** ticked and click **Finish**.
 
 If Windows shows **Windows protected your PC**, SmartScreen is warning about a program that hasn't built a reputation yet: click **More info**, then **Run anyway**. Do it only for an installer downloaded from this page.
-
-### macOS
-
-1. Open the `.dmg` and drag **Lyra** into **Applications**.
-2. Start Lyra from **Applications**. Started from the disk image it works, but it can't update itself.
-3. If macOS says it can't open Lyra, go to **System Settings › Privacy & Security**, find the message about Lyra and click **Open Anyway**.
 
 ### Linux
 
@@ -89,7 +82,6 @@ Everything you make and download lives in the Lyra folder, outside the program:
 | System | Lyra folder |
 |---|---|
 | Windows | `%LOCALAPPDATA%\Lyra` |
-| macOS | `~/Library/Application Support/Lyra` |
 | Linux | `~/.local/share/Lyra` |
 
 Inside are `strategies`, `overlays`, `metrics`, `weights`, `indicators` and `data`; the folders Lyra keeps for itself are hidden. **Settings › Lyra folder** shows where it is and opens it. To keep it somewhere else, for example on another disk, set the `LYRA_HOME` environment variable to that folder before starting Lyra.
@@ -97,7 +89,6 @@ Inside are `strategies`, `overlays`, `metrics`, `weights`, `indicators` and `dat
 ### Uninstall
 
 - **Windows**: open **Settings › Apps**, find Lyra and choose **Uninstall**.
-- **macOS**: drag Lyra from **Applications** to the Trash.
 - **Linux**: delete the AppImage.
 
 This removes the program, not the Lyra folder: delete that too if you want your work and data gone.

@@ -13,11 +13,11 @@ Lyra is a desktop app for building, testing and running systematic trading strat
 ## What's inside
 
 - **Studio**: strategies, indicators, overlays, metrics, weighting modes and data sources, built from blocks or written in Python. The AI agent writes and fixes them for you, and Genetics searches for new trading rules by genetic programming.
-- **View**: charts with indicators, drawing tools and bar-by-bar replay; order flow (footprint, liquidity map, market book); real-time prices from your Finnhub or dxFeed account. Earnings, news and your own data appear as events on the time axis.
+- **View**: charts with indicators, drawing tools and bar-by-bar replay; order flow (footprint, liquidity map, market book); real-time prices from your Finnhub or dxFeed account, or from a data feed you add. Earnings, news and your own data appear as events on the time axis.
 - **Streams**: backtests and their out-of-sample results, strategy by strategy, with an export to Excel or CSV.
 - **Projects**: several strategies combined into one portfolio, weighted the way you choose (equal weight, inverse covariance, HRP, risk parity, Kelly, Black–Litterman and others).
 - **Live**: strategies and projects running on a paper account or on MetaTrader 5, with a kill switch for a strategy, an asset class or the whole account.
-- **Data**: prices and everything your strategies read besides them (earnings, financial statements, news, macro series, policy rates), kept up to date, plus your own files.
+- **Data**: prices and everything your strategies read besides them (earnings, financial statements, news, macro series, policy rates), kept up to date, plus your own files. Any site that publishes candles, trades or order books can become a data feed, without writing code.
 - **Community**: the marketplace, messages and feedback, with your Lyra Capital account. The marketplace opens after the beta.
 
 ## Download
@@ -29,7 +29,7 @@ Open the **[releases page](../../releases)**. The newest version is at the top: 
 | Windows 10 or 11, 64-bit | the `.exe` file, `Lyra-Setup-<version>.exe` |
 | Linux, 64-bit | the `.AppImage` file |
 
-You need that file only once: from then on Lyra updates itself. The other files of a release (`.yml`, `.blockmap`, `.zip`) are what installed copies read to update. If a release has no file for your system, that version is not available for it.
+You need that file only once: from then on Lyra updates itself. The other files of a release (`.yml`, `.blockmap`) are what installed copies read to update. If a release has no file for your system, that version is not available for it.
 
 The program takes about 400 MB. Market data and backtests take more as you add them.
 
